@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/parnavroy8709021/leetjava/tree/master/0001-two-sum) |
 | [0033-search-in-rotated-sorted-array](https://github.com/parnavroy8709021/leetjava/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/parnavroy8709021/leetjava/tree/master/0035-search-insert-position) |
+| [0056-merge-intervals](https://github.com/parnavroy8709021/leetjava/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/parnavroy8709021/leetjava/tree/master/0075-sort-colors) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/parnavroy8709021/leetjava/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0912-sort-an-array](https://github.com/parnavroy8709021/leetjava/tree/master/0912-sort-an-array) |
@@ -27,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0056-merge-intervals](https://github.com/parnavroy8709021/leetjava/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/parnavroy8709021/leetjava/tree/master/0075-sort-colors) |
 | [0912-sort-an-array](https://github.com/parnavroy8709021/leetjava/tree/master/0912-sort-an-array) |
 ## Heap (Priority Queue)
@@ -73,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Quicksort
 |  |
 | ------- |
+| [0056-merge-intervals](https://github.com/parnavroy8709021/leetjava/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/parnavroy8709021/leetjava/tree/master/0075-sort-colors) |
 ## Bubble Sort
 |  |
